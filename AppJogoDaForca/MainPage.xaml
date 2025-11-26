@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppJogoDaForca.MainPage">
+
+
+    <FlexLayout Direction="Column" JustifyContent="SpaceBetween" AlignItems="Center">
+        <Button
+            x:Name="Reset"
+            Margin="0, 20, 0 ,0"
+            Text="Reiniciar"
+            FontSize="18"
+            BackgroundColor="Transparent"
+            Clicked="OnClickedReset"/>
+
+        <Image
+            x:Name="Forca"
+            Source="Forca1.png"
+            HeightRequest="185"
+            Aspect="AspectFit" />
+        <Label
+            x:Name="LblTips"
+            FontSize="36" />
+
+        <Label
+            x:Name="LblText"
+            CharacterSpacing="8"
+            FontSize="36" />
+
+        <!-- First Row -->
+        <VerticalStackLayout x:Name="KeyboardContainer" HorizontalOptions="Center" Spacing="3" Margin="0, 0, 0, 20">
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="3">
+
+                <Button Text="Q" Clicked="OnButtonClicked" />
+                <Button Text="W" Clicked="OnButtonClicked" />
+                <Button Text="E" Clicked="OnButtonClicked" />
+                <Button Text="R" Clicked="OnButtonClicked" />
+                <Button Text="T" Clicked="OnButtonClicked" />
+                <Button Text="Y" Clicked="OnButtonClicked" />
+                <Button Text="U" Clicked="OnButtonClicked" />
+                <Button Text="I" Clicked="OnButtonClicked" />
+                <Button Text="O" Clicked="OnButtonClicked" />
+                <Button Text="P" Clicked="OnButtonClicked" />
+
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="3">
+
+                <Button Text="A" Clicked="OnButtonClicked" />
+                <Button Text="S" Clicked="OnButtonClicked" />
+                <Button Text="D" Clicked="OnButtonClicked" />
+                <Button Text="F" Clicked="OnButtonClicked" />
+                <Button Text="G" Clicked="OnButtonClicked" />
+                <Button Text="H" Clicked="OnButtonClicked" />
+                <Button Text="J" Clicked="OnButtonClicked" />
+                <Button Text="K" Clicked="OnButtonClicked" />
+                <Button Text="L" Clicked="OnButtonClicked" />
+                <Button Text="Ç" Clicked="OnButtonClicked" />
+
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="3">
+
+                <Button Text="Z" Clicked="OnButtonClicked" />
+                <Button Text="X" Clicked="OnButtonClicked" />
+                <Button Text="C" Clicked="OnButtonClicked" />
+                <Button Text="V" Clicked="OnButtonClicked" />
+                <Button Text="B" Clicked="OnButtonClicked" />
+                <Button Text="N" Clicked="OnButtonClicked" />
+                <Button Text="M" Clicked="OnButtonClicked" />
+
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+    </FlexLayout>
+
+
+</ContentPage>

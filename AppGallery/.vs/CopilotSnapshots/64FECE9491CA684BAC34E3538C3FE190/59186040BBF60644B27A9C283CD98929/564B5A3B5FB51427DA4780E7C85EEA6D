@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:AppGallery.Views.Lists.Models"
+             x:Class="AppGallery.Views.Lists.CollectionViewPage"
+             Title="CollectionViewPage">
+    <Grid>
+
+        <RefreshView RefreshColor="Aqua" Refreshing="RefreshView_OnRefreshing">
+
+            <CollectionView 
+                x:Name="CollectionViewControl"
+                ItemsSource="{Binding}" 
+                            RemainingItemsThreshold="-1" 
+                            RemainingItemsThresholdReached="ItemsView_OnRemainingItemsThresholdReached"
+                            IsGrouped="True"
+
+                            SelectionMode="Multiple"
+                            SelectionChanged="SelectableItemsView_OnSelectionChanged"
+
+                            ItemsLayout="VerticalLinear, 1"
+            >
+                <CollectionView.Header>
+                    <Label x:Name="LblSelectedMovies"/>
+                </CollectionView.Header>
+                <CollectionView.GroupHeaderTemplate>
+                    <DataTemplate x:DataType="models:GroupedMovie">
+                        <HorizontalStackLayout Padding="10" BackgroundColor="LightGray">
+                            <Label Text="Início " />
+                            <Label Text="{Binding CompanyName}" />
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </CollectionView.GroupHeaderTemplate>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <VerticalStackLayout Spacing="12" Margin="10" x:DataType="models:Movie">
+                            <Label Text="{Binding Name}" FontAttributes="Bold" />
+                            <Label Text="{Binding Description}" />
+                            <HorizontalStackLayout Spacing="8">
+                                <Label Text="{Binding LaunchYear}" />
+                                <Label Text="{Binding Duration}" />
+                            </HorizontalStackLayout>
+
+                            <BoxView HeightRequest="1" Color="LightGray" />
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+                <CollectionView.GroupFooterTemplate>
+                    <DataTemplate x:DataType="models:GroupedMovie">
+                        <HorizontalStackLayout Margin="0, 20, 0, 0" Padding="10" BackgroundColor="#f2f2f2">
+                            <Label Text="Final "/>
+                            <Label Text="{Binding CompanyName }"/>
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </CollectionView.GroupFooterTemplate>
+            </CollectionView>
+
+        </RefreshView>
+
+        <Button Text="Vá para o index 5" Clicked="Button_OnClicked" HorizontalOptions="Center" VerticalOptions="Start" Margin="20"/>
+
+    </Grid>
+</ContentPage>

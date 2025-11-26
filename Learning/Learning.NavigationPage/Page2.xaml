@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Learning.NavigationPage.Page2">
+    <ContentPage.Content>
+        <VerticalStackLayout>
+
+            <Label
+                Text="Page 2"
+                FontSize="50" />
+            <Button
+                Text="Prev"
+                HorizontalOptions="End"
+                Clicked="OnNavigationPrev" />
+            <Button
+                Text="Next"
+                HorizontalOptions="End"
+                Clicked="OnNavigationNext"
+                />
+        </VerticalStackLayout>
+
+
+    </ContentPage.Content>
+</ContentPage>

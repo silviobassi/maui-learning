@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Components.Forms.RadioButtonPage"
+             Title="RadioButtonPage">
+    <VerticalStackLayout Padding="10" Spacing="10">
+        <StackLayout Padding="10" Spacing="5">
+            <Label
+                Text="Qual linguagem de programação você mais gosta?"
+                VerticalOptions="Center"
+                HorizontalOptions="Start" />
+
+            <RadioButton Content="C#" />
+            <RadioButton Content="Java" />
+            <RadioButton Content="Javascript" />
+        </StackLayout>
+
+        <StackLayout Padding="10" Spacing="5">
+            <Label
+                Text="Qual linguagem de programação você menos gosta?"
+                VerticalOptions="Center"
+                HorizontalOptions="Start" />
+
+            <RadioButton Content="C#" />
+            <RadioButton Content="Java" />
+            <RadioButton Content="Javascript" />
+        </StackLayout>
+
+        <StackLayout Padding="10" Spacing="5">
+            <Label
+                Text="Qual é o mascote do dotnet maui?"
+                VerticalOptions="Center"
+                HorizontalOptions="Start" />
+
+            <RadioButton Value="Robot">
+                <RadioButton.Content>
+                    <HorizontalStackLayout Spacing="10">
+                        <Label Text="Robot" />
+                        <Image Source="dotnet_bot.png" HeightRequest="50"/>
+                    </HorizontalStackLayout>
+                </RadioButton.Content>
+            </RadioButton>
+
+            <RadioButton Content="Java" />
+            <RadioButton Content="Javascript" />
+        </StackLayout>
+
+
+    </VerticalStackLayout>
+</ContentPage>

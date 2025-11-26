@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Layouts.FlexLayoutPage"
+             Title="FlexLayoutPage">
+
+    <FlexLayout Direction="Row" AlignItems="Center" JustifyContent="Start" Wrap="Wrap">
+
+        <Label Text="Linha 1" FlexLayout.AlignSelf="Start" FlexLayout.Order="1" FlexLayout.Basis="30%"
+               BackgroundColor="BlueViolet" />
+        <Label Text="Linha 2" FlexLayout.AlignSelf="Center" FlexLayout.Grow="1" FlexLayout.Order="0"
+               BackgroundColor="Brown" />
+        <Label Text="Linha 3" FlexLayout.AlignSelf="End" FlexLayout.Grow="1" FlexLayout.Order="3"
+               BackgroundColor="Coral" />
+        <Label Text="Linha 4" FlexLayout.AlignSelf="Stretch" FlexLayout.Order="2" BackgroundColor="DarkGreen" />
+        <Label Text="Linha 5" BackgroundColor="CornflowerBlue" />
+        <Label Text="Linha 6" BackgroundColor="Crimson" />
+        <Label Text="Linha 7" BackgroundColor="DarkKhaki" />
+        <Label Text="Linha 8" BackgroundColor="Goldenrod" />
+        <Label Text="Linha 9" BackgroundColor="Magenta" />
+
+    </FlexLayout>
+
+</ContentPage>

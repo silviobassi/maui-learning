@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:AppGallery.Views.Lists.Models"
+             x:Class="AppGallery.Views.Lists.CarouselViewPage"
+             Title="CarouselViewPage">
+    <CarouselView x:Name="CarouselViewControl">
+
+        <CarouselView.ItemTemplate>
+
+            <DataTemplate x:DataType="models:Movie">
+
+                <VerticalStackLayout Padding="16, 20, 16, 0">
+
+                    <VerticalStackLayout Spacing="7" BackgroundColor="#FAFAFA" Padding="12">
+
+                        <VerticalStackLayout.Shadow>
+                            <Shadow Brush="Black"
+                                    Offset="10,10"
+                                    Radius="10"
+                                    Opacity="0.3" />
+                        </VerticalStackLayout.Shadow>
+
+                        <Label Text="{Binding Name}"  FontSize="18" />
+                        <Label Text="{Binding Description}" TextColor="Gray" />
+
+                        <HorizontalStackLayout Spacing="7" HorizontalOptions="End">
+
+                            <Label Text="{Binding Duration}" />
+                            <Label Text="{Binding LaunchYear}" />
+
+                        </HorizontalStackLayout>
+
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+
+            </DataTemplate>
+
+        </CarouselView.ItemTemplate>
+
+    </CarouselView>
+</ContentPage>

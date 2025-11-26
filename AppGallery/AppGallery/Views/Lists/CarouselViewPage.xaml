@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:AppGallery.Views.Lists.Models"
+             x:Class="AppGallery.Views.Lists.CarouselViewPage"
+             Title="CarouselViewPage">
+    <ContentPage.Resources>
+        <Style TargetType="BoxView" x:Key="IndicatorStyle">
+            <Setter Property="VisualStateManager.VisualStateGroups">
+                <VisualStateGroupList>
+                    <VisualStateGroup x:Name="CommonStates">
+                        <VisualState x:Name="Normal">
+                            <VisualState.Setters>
+                                <Setter 
+                                    Property="Color" 
+                                    Value="CornflowerBlue"/>
+                            </VisualState.Setters>
+                        </VisualState>
+                        <VisualState x:Name="Selected">
+                            <VisualState.Setters>
+                                <Setter 
+                                    Property="Color"
+                                    Value="Bisque"/>
+                            </VisualState.Setters>
+                        </VisualState>
+                    </VisualStateGroup>
+                </VisualStateGroupList>
+            </Setter>
+        </Style>
+    </ContentPage.Resources>
+
+    <Grid>
+        <CarouselView 
+        x:Name="CarouselViewControl"
+        IsSwipeEnabled="True"
+        Position="1"
+        Loop="False"
+        PeekAreaInsets="60"
+        IndicatorView="IndicatorViewControl">
+
+            <CarouselView.ItemsLayout>
+                <LinearItemsLayout 
+                Orientation="Horizontal"
+                ItemSpacing="0"
+                SnapPointsType="Mandatory"
+                SnapPointsAlignment="Center"/>
+            </CarouselView.ItemsLayout>
+
+            <CarouselView.ItemTemplate>
+
+                <DataTemplate x:DataType="models:Movie">
+
+                    <VerticalStackLayout Padding="16, 20, 16, 0" BackgroundColor="AliceBlue">
+
+                        <VerticalStackLayout 
+                        Spacing="7" 
+                        BackgroundColor="#FAFAFA" 
+                        Padding="12">
+
+                            <Label Text="{Binding Name}"  FontSize="18" />
+                            <Label Text="{Binding Description}" TextColor="Gray" />
+
+                            <HorizontalStackLayout Spacing="7" HorizontalOptions="End">
+
+                                <Label Text="{Binding Duration}" />
+                                <Label Text="{Binding LaunchYear}" />
+
+                            </HorizontalStackLayout>
+
+                        </VerticalStackLayout>
+
+                    </VerticalStackLayout>
+
+                </DataTemplate>
+
+            </CarouselView.ItemTemplate>
+
+        </CarouselView>
+
+        <!-- Default Indicator
+        
+        <IndicatorView 
+            x:Name="IndicatorViewControl"
+            HorizontalOptions="Center"
+            VerticalOptions="End"
+            Margin="20"
+            IndicatorColor="CornflowerBlue"
+            SelectedIndicatorColor="DeepSkyBlue"
+            IndicatorSize="15"
+            IndicatorsShape="Circle"/>
+        
+        -->
+
+        <!-- Template Indicator -->
+
+        <IndicatorView 
+            x:Name="IndicatorViewControl"
+            HorizontalOptions="Center"
+            VerticalOptions="End"
+            Margin="20"
+            IndicatorColor="Transparent"
+            SelectedIndicatorColor="Transparent"
+            IndicatorSize="15"
+            IndicatorsShape="Circle">
+
+            <IndicatorView.IndicatorTemplate>
+                <DataTemplate>
+                    <BoxView 
+                        WidthRequest="20" 
+                        HeightRequest="10"
+                        Style="{StaticResource IndicatorStyle}"
+                        CornerRadius="3"/>
+                </DataTemplate>
+            </IndicatorView.IndicatorTemplate>
+        </IndicatorView>
+
+    </Grid>
+</ContentPage>

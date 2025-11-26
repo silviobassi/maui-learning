@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:AppGallery.Views.Lists.Models"
+             xmlns:utils="clr-namespace:AppGallery.Views.Lists.Utils"
+             x:Class="AppGallery.Views.Lists.DataTemplateSelectorPage"
+             Title="DataTemplateSelectorPage">
+
+    <ContentPage.Resources>
+
+        <DataTemplate x:DataType="models:Movie" x:Key="DataTemplateDefaultMovie">
+            <Grid
+                RowDefinitions="Auto, Auto"
+                ColumnDefinitions="*, 40"
+                Padding="16"
+                Margin="16, 0, 16, 16">
+                <Label
+                    Text="{Binding Name}"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="{Binding LaunchYear}"
+                    Grid.Column="1" />
+
+                <Label
+                    Text="{Binding Description}"
+                    Grid.Row="1"
+                    Grid.ColumnSpan="2"
+                    TextColor="Gray" />
+
+            </Grid>
+        </DataTemplate>
+
+        <DataTemplate x:DataType="models:Movie" x:Key="DataTemplateLongMovie">
+            <Grid
+                BackgroundColor="AliceBlue"
+                RowDefinitions="Auto, Auto"
+                ColumnDefinitions="*, 40"
+                Padding="16"
+                Margin="16, 0, 16, 16">
+                <Label
+                    Text="{Binding Name}"
+                    FontAttributes="Bold" />
+
+                <Label
+                    Text="{Binding LaunchYear}"
+                    Grid.Column="1" />
+
+                <Label
+                    Text="{Binding Description}"
+                    Grid.Row="1"
+                    TextColor="Gray" />
+
+                <VerticalStackLayout
+                    Grid.Row="1"
+                    Grid.Column="1" Spacing="5"
+                    VerticalOptions="End">
+
+                    <Image Source="time.png" WidthRequest="25" />
+                    <Label Text="{Binding Duration}" FontSize="10" />
+                </VerticalStackLayout>
+
+            </Grid>
+        </DataTemplate>
+
+        <utils:MovieTemplateSelector
+            x:Key="MovieTemplateSelector"
+            TemplateMovieDefault="{StaticResource DataTemplateDefaultMovie}"
+            TemplateLongMovie="{StaticResource DataTemplateLongMovie}" />
+
+    </ContentPage.Resources>
+
+    <CollectionView
+        x:Name="CollectionViewControl"
+        ItemTemplate="{StaticResource MovieTemplateSelector}" />
+
+</ContentPage>

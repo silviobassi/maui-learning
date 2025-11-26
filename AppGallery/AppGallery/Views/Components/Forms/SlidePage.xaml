@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Components.Forms.SlidePage"
+             Title="SlidePage">
+    <VerticalStackLayout Padding="10" Spacing="10">
+        <Label
+            Text="Quantidade de quartos:"
+            VerticalOptions="Center"
+            HorizontalOptions="Start" />
+
+        <Slider
+            x:Name="SliderName"
+
+            ValueChanged="SliderName_OnValueChanged"
+            DragCompleted="SliderName_OnDragCompleted"
+            DragStarted="SliderName_OnDragStarted"
+
+            Value="5"
+            Minimum="0"
+            Maximum="10"
+            MinimumTrackColor="AliceBlue"
+            MaximumTrackColor="DeepSkyBlue"
+            ThumbColor="CadetBlue" />
+
+        <Label x:Name="LblValue" />
+        <Label x:Name="LblDRagInit" />
+        <Label x:Name="LblDRagComplet" />
+    </VerticalStackLayout>
+</ContentPage>

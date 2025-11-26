@@ -1,0 +1,9 @@
+namespace AppGallery.Views.Cells;
+
+public partial class ImageCellPage : ContentPage
+{
+	public ImageCellPage()
+	{
+		InitializeComponent();
+	}
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Components.Forms.PickerPage"
+             Title="PickerPage">
+    <VerticalStackLayout Padding="10" Spacing="10">
+        <Picker 
+            Title="Marcas" 
+            TitleColor="MediumVioletRed"
+            SelectedIndexChanged="Picker_OnSelectedIndexChanged"
+            >
+
+            <Picker.ItemsSource>
+
+                <x:Array Type="{x:Type x:String}">
+
+                    <x:String>FIAT</x:String>
+                    <x:String>VOLKSWAGEN</x:String>
+                    <x:String>CHEVROLET</x:String>
+                    <x:String>RENAULT</x:String>
+                    <x:String>PEUGEOT</x:String>
+
+                </x:Array>
+
+            </Picker.ItemsSource>
+
+        </Picker>
+
+        <Label x:Name="LblValue"/>
+    </VerticalStackLayout>
+</ContentPage>

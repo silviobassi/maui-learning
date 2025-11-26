@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppNumeroDaSorte.MainPage">
+
+    <ContentPage.Content>
+
+        <VerticalStackLayout VerticalOptions="Center">
+
+            <Image
+                Source="logo_green.png"
+                WidthRequest="74"
+                HeightRequest="115" />
+            <Label
+                x:Name="NameApp"
+                Text="Número da Sorte"
+                TextColor="#00AB37"
+                Margin="0,20,0,158"
+                VerticalOptions="Center"
+                HorizontalOptions="Center" />
+
+            <VerticalStackLayout x:Name="ContainerLuckNumbers" IsVisible="False">
+                <Label Text="O número da sorte é:" HorizontalOptions="Center" Margin="0,20,0,0" />
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="10" Margin="0, 55">
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber01" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber02" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber03" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber04" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber05" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                    <Border Stroke="#00AB37" StrokeThickness="2" Padding="7,5" StrokeShape="RoundRectangle 8">
+                        <Label x:Name="LuckNumber06" Text="" TextColor="#00AB37" FontSize="24" />
+                    </Border>
+                </HorizontalStackLayout>
+
+                <Label Text="Boa sorte!" HorizontalOptions="Center" Margin="0,0,0,50" />
+            </VerticalStackLayout>
+
+            <Button
+                Clicked="OnGenerateLuckNumbers"
+                Text="Gerar número da sorte"
+                HorizontalOptions="Center" />
+        </VerticalStackLayout>
+
+    </ContentPage.Content>
+</ContentPage>

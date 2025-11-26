@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Components.Mains.ImagePage"
+             Title="ImagePage">
+
+    <ScrollView>
+
+        <VerticalStackLayout Spacing="20">
+
+            <Image
+                Source="https://cpv.ifsp.edu.br/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image03_grd.png"
+                Aspect="AspectFit"
+                IsOpaque="True"
+                IsAnimationPlaying="True"
+
+                x:Name="Imagem01"
+                BackgroundColor="Gray"
+                />
+
+
+            <!-- <Label Text="AspectFill" HorizontalOptions="Center" />
+
+            <Label Text="AspectFit" HorizontalOptions="Center" />
+            <Image
+                Aspect="AspectFit"
+                BackgroundColor="Gray"
+                WidthRequest="300"
+                HeightRequest="300"
+                Source="https://cpv.ifsp.edu.br/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image03_grd.png" />
+
+            <Label Text="AspectFill" HorizontalOptions="Center" />
+            <Image
+                Aspect="AspectFill"
+                BackgroundColor="Gray"
+                WidthRequest="300"
+                HeightRequest="300"
+                Source="https://cpv.ifsp.edu.br/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image03_grd.png" />
+
+            <Label Text="Fill" HorizontalOptions="Center" />
+            <Image
+                Aspect="Fill"
+                BackgroundColor="Gray"
+                WidthRequest="300"
+                HeightRequest="300"
+                Source="https://cpv.ifsp.edu.br/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image03_grd.png" />
+
+            <Label Text="Center" HorizontalOptions="Center" />
+            <Image
+                Aspect="Center"
+                BackgroundColor="Gray"
+                WidthRequest="300"
+                HeightRequest="300"
+                Source="https://cpv.ifsp.edu.br/images/phocagallery/galeria2/thumbs/phoca_thumb_l_image03_grd.png" />
+       
+            <Image Source="dotnet_bot.png" Aspect="Center" />-->
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

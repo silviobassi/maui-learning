@@ -1,0 +1,219 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-android
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AppGallery
+build_property.ProjectDir = D:\Courses\Maui\AppGallery\AppGallery\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Courses/Maui/AppGallery/AppGallery/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/AppFlyout.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.AppFlyout.xaml
+build_metadata.AdditionalFiles.TargetPath = AppFlyout.xaml
+build_metadata.AdditionalFiles.RelativePath = AppFlyout.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Cells/ImageCellPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Cells.ImageCellPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Cells\ImageCellPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Cells\ImageCellPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Cells/SwitchCellPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Cells.SwitchCellPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Cells\SwitchCellPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Cells\SwitchCellPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Cells/TextCellPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Cells.TextCellPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Cells\TextCellPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Cells\TextCellPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/CheckBoxPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.CheckBoxPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\CheckBoxPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\CheckBoxPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/DatePickerPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.DatePickerPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\DatePickerPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\DatePickerPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/EditPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.EditPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\EditPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\EditPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/EntryPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.EntryPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\EntryPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\EntryPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/PickerPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.PickerPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\PickerPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\PickerPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/RadioButtonPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.RadioButtonPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\RadioButtonPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\RadioButtonPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/SearchbarPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.SearchbarPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\SearchbarPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\SearchbarPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/SlidePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.SlidePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\SlidePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\SlidePage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/StepperPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.StepperPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\StepperPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\StepperPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/SwitchPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.SwitchPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\SwitchPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\SwitchPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Forms/TimePickerPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Forms.TimePickerPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Forms\TimePickerPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Forms\TimePickerPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Mains/BoxViewPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Mains.BoxViewPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Mains\BoxViewPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Mains\BoxViewPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Mains/ButtonPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Mains.ButtonPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Mains\ButtonPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Mains\ButtonPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Mains/ImageButtonPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Mains.ImageButtonPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Mains\ImageButtonPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Mains\ImageButtonPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Mains/ImagePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Mains.ImagePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Mains\ImagePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Mains\ImagePage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Components/Mains/LabelPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Components.Mains.LabelPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Components\Mains\LabelPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Components\Mains\LabelPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Layouts/FlexLayoutPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Layouts.FlexLayoutPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Layouts\FlexLayoutPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Layouts\FlexLayoutPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Layouts/StackLayoutPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Layouts.StackLayoutPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Layouts\StackLayoutPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Layouts\StackLayoutPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Lists/CollectionViewPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Lists.CollectionViewPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Lists\CollectionViewPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Lists\CollectionViewPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Lists/ListViewPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Lists.ListViewPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Lists\ListViewPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Lists\ListViewPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Lists/PickerListPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Lists.PickerListPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Lists\PickerListPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Lists\PickerListPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\MainPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Menu.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Menu.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Menu.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Menu.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Visuals/BorderPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Visuals.BorderPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Visuals\BorderPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Visuals\BorderPage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Visuals/FramePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Visuals.FramePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Visuals\FramePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Visuals\FramePage.xaml
+
+[D:/Courses/Maui/AppGallery/AppGallery/Views/Visuals/ShadowPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AppGallery.Views.Visuals.ShadowPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views\Visuals\ShadowPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views\Visuals\ShadowPage.xaml

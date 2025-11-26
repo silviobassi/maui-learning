@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Cells.SwitchCellPage"
+             Title="SwitchCellPage">
+    <VerticalStackLayout Padding="10">
+      <!-- <TableView>
+           <TableSection Title="Configuração">
+               <SwitchCell Text="Backup Diário"/>
+           </TableSection>
+       </TableView>-->
+
+      <TableView Intent="Settings" HasUnevenRows="True">
+          <TableRoot>
+              <TableSection Title="Segurança">
+                <EntryCell Label="Proteger o App com Senha"/>
+              </TableSection>
+
+              <TableSection Title="Backup">
+                <SwitchCell Text="Habilitar Backup"/>
+                <SwitchCell Text="Habilitar Diário"/>
+                <SwitchCell Text="Habilitar Semanal"/>
+                <SwitchCell Text="Habilitar Mensal"/>
+              </TableSection>
+          </TableRoot>
+      </TableView>
+    </VerticalStackLayout>
+</ContentPage>

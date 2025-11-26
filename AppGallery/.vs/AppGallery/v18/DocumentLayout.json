@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Courses\\Maui\\AppGallery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\views\\lists\\utils\\movietemplateselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\views\\lists\\utils\\movietemplateselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\views\\lists\\datatemplateselectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\views\\lists\\datatemplateselectorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\silvi\\AppData\\Local\\SourceServer\\8bed39aa716b12a18aa74dc4f403fb434a761ae7c563362478fc501826675cee\\src\\Controls\\src\\Core\\Handlers\\Items\\Android\\TemplatedItemViewHolder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TemplatedItemViewHolder.cs",
+              "DocumentMoniker": "C:\\Users\\silvi\\AppData\\Local\\SourceServer\\8bed39aa716b12a18aa74dc4f403fb434a761ae7c563362478fc501826675cee\\src\\Controls\\src\\Core\\Handlers\\Items\\Android\\TemplatedItemViewHolder.cs",
+              "ToolTip": "C:\\Users\\silvi\\AppData\\Local\\SourceServer\\8bed39aa716b12a18aa74dc4f403fb434a761ae7c563362478fc501826675cee\\src\\Controls\\src\\Core\\Handlers\\Items\\Android\\TemplatedItemViewHolder.cs [Read Only]",
+              "ViewState": "AgIAAE4AAAAAAAAAAIA1wFUAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T19:38:23.851Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovieTemplateSelector.cs",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\Utils\\MovieTemplateSelector.cs",
+              "RelativeDocumentMoniker": "AppGallery\\Views\\Lists\\Utils\\MovieTemplateSelector.cs",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\Utils\\MovieTemplateSelector.cs",
+              "RelativeToolTip": "AppGallery\\Views\\Lists\\Utils\\MovieTemplateSelector.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T18:59:57.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataTemplateSelectorPage.xaml",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\DataTemplateSelectorPage.xaml",
+              "RelativeDocumentMoniker": "AppGallery\\Views\\Lists\\DataTemplateSelectorPage.xaml",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\DataTemplateSelectorPage.xaml",
+              "RelativeToolTip": "AppGallery\\Views\\Lists\\DataTemplateSelectorPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T17:58:30.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

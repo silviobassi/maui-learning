@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppGallery.Views.Components.Forms.CheckBoxPage">
+    <VerticalStackLayout Padding="10" Spacing="10">
+
+        <Label x:Name="LblLanguage" VerticalOptions="Center" />
+
+        <HorizontalStackLayout>
+            <CheckBox CheckedChanged="CheckBox_OnCheckedChanged" Color="Red" />
+            <Label Text="Java" VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout>
+            <CheckBox CheckedChanged="CheckBox_OnCheckedChanged" Color="MediumPurple" />
+            <Label Text="C#" VerticalOptions="Center" />
+        </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>

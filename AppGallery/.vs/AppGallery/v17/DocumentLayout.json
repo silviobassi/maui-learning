@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Courses\\Maui\\AppGallery\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\views\\lists\\collectionviewpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\views\\lists\\collectionviewpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\views\\lists\\collectionviewpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\views\\lists\\collectionviewpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\views\\lists\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\views\\lists\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|d:\\courses\\maui\\appgallery\\appgallery\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC1B89B2-AC9A-4245-B408-AE670AB4BB17}|AppGallery\\AppGallery.csproj|solutionrelative:appgallery\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "AppGallery\\Views\\Lists\\Models\\Movie.cs",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\Models\\Movie.cs",
+              "RelativeToolTip": "AppGallery\\Views\\Lists\\Models\\Movie.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAEBDwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T19:47:06.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CollectionViewPage.xaml.cs",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\CollectionViewPage.xaml.cs",
+              "RelativeDocumentMoniker": "AppGallery\\Views\\Lists\\CollectionViewPage.xaml.cs",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\CollectionViewPage.xaml.cs",
+              "RelativeToolTip": "AppGallery\\Views\\Lists\\CollectionViewPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA9wBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-14T19:37:20.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CollectionViewPage.xaml",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\CollectionViewPage.xaml",
+              "RelativeDocumentMoniker": "AppGallery\\Views\\Lists\\CollectionViewPage.xaml",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Views\\Lists\\CollectionViewPage.xaml",
+              "RelativeToolTip": "AppGallery\\Views\\Lists\\CollectionViewPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-14T19:31:17.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "AppGallery\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "D:\\Courses\\Maui\\AppGallery\\AppGallery\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "AppGallery\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAmwNEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T04:43:29.926Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
